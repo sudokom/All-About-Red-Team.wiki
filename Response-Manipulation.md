@@ -28,3 +28,11 @@ The bug can be reproduced by following few steps:
 ![](https://miro.medium.com/max/828/1*S_5wNipX9maR43at-Slryg.png)
 
 5. Now, paste the response you copied in step 1 and press forward. Then, you would successully bypass the OTP check and lead you to your login session.
+
+
+***
+
+## Refferences
+* https://medium.com/techiepedia/response-manipulation-leads-to-account-takeover-e1a250acb003
+* https://systemweakness.com/response-manipulation-in-the-admin-panel-lead-to-pii-leakage-2926b89ea2d0
+* https://infosecwriteups.com/how-response-manipulation-got-me-a-little-but-sweet-bounty-38b515ca0910
