@@ -29,3 +29,7 @@ Now we have a get parameter on the blank page. 👌 Let’s try to get XSS !!
 `Payload : “><img onerror=alert(1) src>`
 
 ![](https://miro.medium.com/max/1400/1*aO0WD1_-7Q--uHFbMv8PfQ.png)
+
+### Refferences:
+* https://medium.com/@gguzelkokar.mdbf15/get-reflected-xss-within-3-minutes-baa314e25489
+* https://github.com/sudokom/NewbieBounty/wiki/XSS-Injections
