@@ -1,8 +1,8 @@
 # [1] Response Manipulation leads to Account Takeover
-## Description
+### Description
 This finding mainly relies on misusage of OTP to check user’s authentication which they bypass its OTP check using response manipulation.
 
-## Login Process of the App
+### Login Process of the App
 This program’s user authentication is a bit different from other. It doesn’t take any password at login page. Instead, it would send an OTP to your e-mail everytime you login, and you need to provide the correct OTP within a few minutes in order to gain a successful login. A successful login request and response is as per below:
 ![](https://miro.medium.com/max/1400/1*XqWwu9xpfBa4kF3GQrL87w.png)
 
@@ -14,7 +14,7 @@ However, if the OTP is incorrect, it would return something like below:
 
 After logging in for several times, I noticed something wrong here. I noticed that for each time I login, the token does not change at all and this token has been used kind of as a session cookies to determine user’s authentication. So, I try to use response manipulation to login to the web app with a wrong OTP.
 
-## How to Reproduce the Bug
+### How to Reproduce the Bug
 The bug can be reproduced by following few steps:
 
 1. Copy the successful login response message below:
@@ -32,7 +32,7 @@ The bug can be reproduced by following few steps:
 
 ***
 
-## Refferences
+### Refferences
 * https://medium.com/techiepedia/response-manipulation-leads-to-account-takeover-e1a250acb003
 * https://systemweakness.com/response-manipulation-in-the-admin-panel-lead-to-pii-leakage-2926b89ea2d0
 * https://infosecwriteups.com/how-response-manipulation-got-me-a-little-but-sweet-bounty-38b515ca0910
