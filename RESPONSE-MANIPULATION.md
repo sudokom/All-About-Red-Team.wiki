@@ -1,4 +1,4 @@
-# [1] Response Manipulation leads to Account Takeover
+## Response Manipulation leads to Account Takeover
 ### Description
 This finding mainly relies on misusage of OTP to check user’s authentication which they bypass its OTP check using response manipulation.
 
